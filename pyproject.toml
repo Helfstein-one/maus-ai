@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "maus-ai"
+version = "0.1.0"
+description = "Maus-AI: Resilient, code-survival focused AI agent."
+authors = ["Mauricio Helfstein"]
+readme = "README.md"
+packages = [{include = "maus_ai"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+google-genai = "^0.5.0"
+rich = "^13.7.1"
+fastapi = "^0.111.0"
+pydantic = "^2.7.1"
+python-dotenv = "^1.0.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
